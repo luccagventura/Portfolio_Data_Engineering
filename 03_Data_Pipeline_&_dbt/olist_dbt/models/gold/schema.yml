@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: obt_sales_performance
+    description: "Tabela Fato/Dimensão consolidada (OBT) para análise de vendas"
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+      - name: order_item_id
+        tests:
+          - not_null

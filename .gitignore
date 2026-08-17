@@ -1,0 +1,20 @@
+# Ambientes virtuais e Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Logs e arquivos compilados do dbt
+03_Data_Pipeline_&_dbt/olist_dbt/target/
+03_Data_Pipeline_&_dbt/olist_dbt/dbt_packages/
+03_Data_Pipeline_&_dbt/olist_dbt/logs/
+logs/
+
+# Arquivos do sistema operacional e IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Credenciais e arquivos de ambiente (segurança)
+*.json
+.env
