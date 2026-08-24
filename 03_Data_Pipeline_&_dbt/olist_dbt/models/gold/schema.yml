@@ -16,3 +16,14 @@ models:
       - name: customer_id
         tests:
           - not_null
+
+  - name: obt_rfm_segmentation
+    description: "One Big Table de segmentação de clientes baseada em Recência, Frequência e Valor Monetário (RFM)"
+    columns:
+      - name: customer_unique_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_segment
+        tests:
+          - not_null
