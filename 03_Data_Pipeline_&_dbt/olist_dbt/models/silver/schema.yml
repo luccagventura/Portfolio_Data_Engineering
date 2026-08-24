@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: silver_orders_cleaned
+    description: "Tabela de pedidos limpa com regras de SLA"
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null

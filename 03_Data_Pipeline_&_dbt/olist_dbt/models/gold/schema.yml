@@ -10,3 +10,9 @@ models:
       - name: order_item_id
         tests:
           - not_null
+      - name: price_amount
+        tests:
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null

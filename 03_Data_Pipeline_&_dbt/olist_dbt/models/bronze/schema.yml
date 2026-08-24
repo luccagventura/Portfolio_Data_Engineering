@@ -6,11 +6,37 @@ sources:
     schema: bronze_portifolio
     tables:
       - name: raw_customers
+        columns:
+          - name: customer_id
+            tests:
+              - unique
+              - not_null
+
       - name: raw_orders
+        columns:
+          - name: order_id
+            tests:
+              - unique
+              - not_null
+
       - name: raw_order_items
+        columns:
+          - name: order_id
+            tests:
+              - not_null
+          - name: order_item_id
+            tests:
+              - not_null
+
       - name: raw_order_payments
       - name: raw_order_reviews
       - name: raw_products
+        columns:
+          - name: product_id
+            tests:
+              - unique
+              - not_null
+
       - name: raw_sellers
       - name: raw_geolocation
       - name: raw_product_category_name_translation
