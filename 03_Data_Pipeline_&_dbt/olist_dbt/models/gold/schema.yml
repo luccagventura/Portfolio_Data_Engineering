@@ -27,3 +27,13 @@ models:
       - name: customer_segment
         tests:
           - not_null
+  
+  - name: obt_delivery_performance
+    description: "One Big Table consolidando dados operacionais de entrega, prazos (SLA) e custos logísticos por pedido e localização"
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+      - name: is_delivered_on_time
+        tests:
+          - not_null
